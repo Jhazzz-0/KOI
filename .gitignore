@@ -1,0 +1,65 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Tool caches and test output
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.secrets/
+secrets
+secrets.*
+credentials
+credentials.*
+*_credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+
+# IDE settings
+.idea/
+.vscode/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Local generated captures
+captures/
+.captures/
+
+# Keep reviewed public screenshots trackable
+!assets/
+!assets/screenshots/
+!assets/screenshots/**
